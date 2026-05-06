@@ -1,0 +1,22 @@
+{
+  "neo-app.json": 1731345776268,
+  "i18n/ListReport/ZC_631_MAGENTO_SO/i18n.properties": 1731338478000,
+  "test/fakeLRep.json": 1731338478000,
+  "manifest.json": 1731345775794,
+  "ext/controller/ListReportExt.controller.js": 1731338478000,
+  "localService/mockserver.js": 1731338478000,
+  "Component.js": 1731338478000,
+  "manifest-bundle.zip": 1731345775833,
+  "Component-preload.js": 1731345776174,
+  "ext/controller/ListReportExt-dbg.controller.js": 1731338478000,
+  "localService/mockserver-dbg.js": 1731338478000,
+  "Component-dbg.js": 1731338478000,
+  "i18n/i18n.properties": 1731338478000,
+  "di.code-validation.core_issues.json": 1731345779732,
+  "resources.json": 1731345779745,
+  "test/flpSandboxMockServer.html": 1731338478000,
+  "test/flpSandbox.html": 1731338478000,
+  "localService/metadata.xml": 1731338478000,
+  "localService/ZC_631_MAGENTO_SO_CDS_VAN.xml": 1731338478000,
+  "annotations/annotations.xml": 1731338478000
+}
